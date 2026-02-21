@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Pandit Kandala Sri Ram Murthy Sarma — Vedic Spiritual Authority | Kakinada</title>
+<meta name="description" content="Pandit Kandala Sri Ram Murthy Sarma — Master of all 4 Vedas. Vedic astrology, pujas, rituals, vaastu & more. Serving 10,000+ clients worldwide from Kakinada, AP."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ivory:#FAF8F3;
+  --cream:#F4EFE5;
+  --cream2:#EDE6D8;
+  --maroon:#7B1D1D;
+  --maroon-deep:#4E0E0E;
+  --maroon-mid:#6B1A1A;
+  --maroon-light:#9B2D2D;
+  --gold:#C8A84B;
+  --gold-light:#E2C97E;
+  --gold-pale:#F5EDCC;
+  --charcoal:#1E1E1E;
+  --mid:#5A5147;
+  --muted:#8A7E74;
+  --border:rgba(107,26,26,0.12);
+  --border-gold:rgba(200,168,75,0.25);
+  --shadow:0 20px 60px rgba(78,14,14,0.12);
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--charcoal);overflow-x:hidden;line-height:1.6}
+
+/* TEXTURE */
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;opacity:.5}
+
+/* SCROLL PROGRESS */
+#prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--maroon),var(--gold));z-index:10001;width:0%;transition:width .1s}
+
+/* ── NAVBAR ── */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:all .4s ease}
+.nav-bar{max-width:1400px;margin:0 auto;padding:1.4rem 3rem;display:flex;align-items:center;justify-content:space-between;transition:all .4s}
+#nav.scrolled .nav-bar{padding:.9rem 3rem}
+#nav.scrolled{background:rgba(250,248,243,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);box-shadow:0 4px 30px rgba(78,14,14,.07)}
+.logo{text-decoration:none;display:flex;flex-direction:column}
+.logo-main{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--maroon);letter-spacing:.02em;line-height:1.1}
+.logo-sub{font-size:.6rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:.15rem}
+.nav-links{display:flex;list-style:none;align-items:center;gap:2.2rem}
+.nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--charcoal);text-decoration:none;transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--gold);transition:width .3s}
+.nav-links a:hover{color:var(--maroon)}
+.nav-links a:hover::after{width:100%}
+.nav-book{background:var(--maroon)!important;color:var(--ivory)!important;padding:.6rem 1.4rem;border-radius:1px;}
+.nav-book::after{display:none!important}
+.nav-book:hover{background:var(--maroon-deep)!important;transform:translateY(-1px);box-shadow:0 6px 20px rgba(78,14,14,.3)}
+.lang-btns{display:flex;gap:.4rem;margin-left:1rem}
+.lang-btn{font-size:.65rem;font-weight:600;letter-spacing:.1em;padding:.35rem .65rem;border:1px solid var(--border-gold);background:transparent;color:var(--muted);cursor:pointer;border-radius:1px;transition:all .3s;font-family:'Jost',sans-serif}
+.lang-btn.active{background:var(--gold);border-color:var(--gold);color:var(--maroon-deep)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:.3rem}
+.hamburger span{width:24px;height:1.5px;background:var(--maroon);transition:all .3s;display:block}
+
+/* ── PAGE ROUTER ── */
+.page{display:none;min-height:100vh;padding-top:80px}
+.page.active{display:block}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:80px}
+.hero-bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse 90% 70% at 80% 30%,rgba(200,168,75,.1) 0%,transparent 60%),
+  radial-gradient(ellipse 70% 90% at -5% 90%,rgba(107,26,26,.07) 0%,transparent 55%),
+  linear-gradient(160deg,var(--ivory) 60%,var(--cream) 100%)}
+.hero-mandala{position:absolute;right:-8%;top:50%;transform:translateY(-50%);width:65vmin;height:65vmin;opacity:.06;pointer-events:none}
+.hero-mandala svg{width:100%;height:100%}
+.hero-inner{max-width:1400px;margin:0 auto;padding:4rem 3rem;display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;position:relative;z-index:1}
+.hero-kicker{display:flex;align-items:center;gap:.8rem;margin-bottom:1.8rem;animation:fadeUp .7s ease both}
+.hero-kicker-line{width:36px;height:1px;background:var(--gold)}
+.hero-kicker span{font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3.2rem,5.5vw,6rem);font-weight:300;line-height:1.05;color:var(--maroon-deep);animation:fadeUp .8s .1s ease both}
+.hero-h1 em{font-style:italic;font-weight:400;color:var(--maroon);display:block}
+.hero-name{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2vw,1.7rem);font-weight:500;color:var(--gold);letter-spacing:.05em;margin:1.2rem 0 .8rem;animation:fadeUp .8s .2s ease both}
+.hero-tagline{font-size:.95rem;line-height:1.9;color:var(--muted);font-weight:300;max-width:500px;margin-bottom:2.5rem;animation:fadeUp .8s .3s ease both}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;animation:fadeUp .8s .4s ease both}
+.hero-langs-pill{display:flex;gap:.5rem;margin-top:1.5rem;animation:fadeUp .8s .5s ease both}
+.lang-pill{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .8rem;border:1px solid var(--border-gold);color:var(--muted);border-radius:20px}
+/* Hero card */
+.hero-card{position:relative;animation:fadeUp .9s .2s ease both}
+.hero-card-inner{background:linear-gradient(135deg,var(--cream) 0%,rgba(200,168,75,.08) 100%);border:1px solid var(--border-gold);border-radius:6px;padding:3rem 2.5rem;position:relative;overflow:hidden}
+.hero-card-inner::before{content:'ॐ';position:absolute;right:-1rem;bottom:-2rem;font-size:14rem;color:rgba(107,26,26,.05);font-family:serif;line-height:1;pointer-events:none}
+.hero-card-accent{position:absolute;top:-12px;right:-12px;width:100%;height:100%;border:1px solid rgba(200,168,75,.2);border-radius:6px;pointer-events:none}
+.portrait-circle{width:130px;height:130px;border-radius:50%;background:linear-gradient(135deg,rgba(107,26,26,.15),rgba(200,168,75,.2));border:2px solid var(--border-gold);display:flex;align-items:center;justify-content:center;font-size:4rem;margin:0 auto 1.5rem}
+.hero-card-name{text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--maroon);font-weight:600;margin-bottom:.3rem}
+.hero-card-title{text-align:center;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.8rem}
+.vedas-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.8rem}
+.veda-tag{background:rgba(107,26,26,.06);border:1px solid var(--border);padding:.55rem .8rem;text-align:center;font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--maroon);font-weight:500;border-radius:2px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--border);padding-top:1.5rem;gap:1rem}
+.stat-item{text-align:center}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--maroon);font-weight:600;line-height:1}
+.stat-lbl{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:.25rem}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:'Jost',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:1rem 2rem;border-radius:1px;cursor:pointer;border:none;text-decoration:none;transition:all .35s ease}
+.btn-primary{background:var(--maroon);color:var(--ivory)}
+.btn-primary:hover{background:var(--maroon-deep);transform:translateY(-2px);box-shadow:0 12px 35px rgba(78,14,14,.3)}
+.btn-gold{background:var(--gold);color:var(--maroon-deep)}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 12px 35px rgba(200,168,75,.4)}
+.btn-outline{background:transparent;color:var(--maroon);border:1px solid var(--maroon)}
+.btn-outline:hover{background:var(--maroon);color:var(--ivory)}
+.btn-outline-light{background:transparent;color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.3)}
+.btn-outline-light:hover{background:rgba(255,255,255,.1)}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#128C7E;transform:translateY(-2px)}
+
+/* ── AUTHORITY STRIP ── */
+.authority{background:var(--maroon-deep);padding:0}
+.authority-inner{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.auth-item{padding:2.5rem 1.5rem;text-align:center;border-right:1px solid rgba(255,255,255,.07);position:relative;overflow:hidden}
+.auth-item:last-child{border-right:none}
+.auth-item::before{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .4s}
+.auth-item:hover::before{transform:scaleX(1)}
+.auth-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:600;color:var(--gold-light);line-height:1;margin-bottom:.3rem}
+.auth-lbl{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.5);font-weight:400}
+
+/* ── SECTION COMMON ── */
+.sec{padding:7rem 3rem}
+.sec-alt{background:var(--cream)}
+.sec-dark{background:var(--maroon-deep)}
+.sec-head{text-align:center;margin-bottom:4.5rem}
+.sec-head.left{text-align:left;margin-bottom:2.5rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.8rem;margin-bottom:1.2rem}
+.eyebrow::before,.eyebrow::after{content:'';display:block;width:28px;height:1px;background:var(--gold)}
+.eyebrow span{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.eyebrow.left::before{display:none}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:300;color:var(--maroon-deep);line-height:1.12}
+.sec-title em{font-style:italic;font-weight:400}
+.sec-title.light{color:var(--gold-light)}
+.sec-sub{font-size:.98rem;color:var(--muted);font-weight:300;line-height:1.9;max-width:600px;margin:1rem auto 0}
+.sec-sub.left{margin:1rem 0 0}
+
+/* ── SERVICES ── */
+.services-tabs{max-width:1400px;margin:0 auto}
+.tab-nav{display:flex;gap:0;border-bottom:1px solid var(--border);margin-bottom:3rem;flex-wrap:wrap}
+.tab-btn{background:none;border:none;font-family:'Jost',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:1rem 1.6rem;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .3s}
+.tab-btn.active{color:var(--maroon);border-bottom-color:var(--gold)}
+.tab-btn:hover{color:var(--maroon)}
+.tab-pane{display:none}
+.tab-pane.active{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border)}
+.svc-card{background:var(--ivory);padding:2.5rem 2rem;transition:all .4s;position:relative;overflow:hidden;cursor:default}
+.svc-card::after{content:'';position:absolute;left:0;bottom:0;width:0;height:3px;background:linear-gradient(90deg,var(--maroon),var(--gold));transition:width .4s}
+.svc-card:hover{background:#fff;box-shadow:0 -4px 0 var(--gold) inset;transform:translateY(-3px);z-index:1}
+.svc-card:hover::after{width:100%}
+.svc-icon{font-size:2rem;margin-bottom:1.2rem;display:block}
+.svc-title{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:500;color:var(--maroon);margin-bottom:.6rem;line-height:1.2}
+.svc-te{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--muted);margin-bottom:.6rem;font-style:italic}
+.svc-desc{font-size:.87rem;line-height:1.85;color:var(--muted);font-weight:300;margin-bottom:1.2rem}
+.svc-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.svc-tag{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .7rem;border:1px solid var(--border-gold);color:var(--gold);border-radius:20px}
+
+/* ── ABOUT ── */
+.about-grid{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center}
+.about-img-wrap{position:relative}
+.about-img-box{aspect-ratio:3/4;background:linear-gradient(145deg,var(--cream) 0%,rgba(200,168,75,.1) 100%);border:1px solid var(--border-gold);border-radius:4px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.about-img-box::before{content:'శ్రీ';font-family:'Cormorant Garamond',serif;font-size:9rem;color:rgba(107,26,26,.05);position:absolute;line-height:1}
+.about-placeholder{font-size:6rem;position:relative;z-index:1}
+.about-corner{position:absolute;width:90px;height:90px}
+.about-corner.tl{top:-14px;left:-14px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
+.about-corner.br{bottom:-14px;right:-14px;border-bottom:2px solid var(--gold);border-right:2px solid var(--gold)}
+.about-badge{position:absolute;bottom:2.5rem;left:-2.5rem;background:var(--maroon);color:var(--ivory);padding:1.5rem;font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;line-height:1.6;max-width:200px;border-radius:2px;box-shadow:var(--shadow)}
+.about-content{}
+.about-body{font-size:.98rem;line-height:1.95;color:var(--muted);font-weight:300;margin-bottom:1.2rem}
+.veda-pills{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:2rem 0}
+.vpill{background:var(--cream);border:1px solid var(--border);padding:.7rem 1rem;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--maroon);font-weight:500;border-radius:2px;transition:all .3s}
+.vpill:hover{background:var(--maroon);color:var(--ivory);border-color:var(--maroon)}
+.values-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.val-item{background:var(--cream);border-left:3px solid var(--gold);padding:1rem 1.2rem}
+.val-icon{font-size:1.3rem;margin-bottom:.4rem}
+.val-title{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--maroon);margin-bottom:.3rem}
+.val-desc{font-size:.82rem;color:var(--muted);font-weight:300;line-height:1.7}
+
+/* ── BOOKING ── */
+.booking-wrap{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1.1fr;gap:5rem;align-items:start}
+.booking-info{}
+.booking-info .sec-title{color:var(--gold-light)}
+.booking-desc{color:rgba(255,255,255,.6);font-size:.95rem;line-height:1.9;font-weight:300;margin:1.5rem 0 2rem}
+.booking-features{list-style:none;display:flex;flex-direction:column;gap:.9rem;margin-bottom:2.5rem}
+.booking-features li{display:flex;align-items:flex-start;gap:.8rem;color:rgba(255,255,255,.7);font-size:.88rem;font-weight:300;line-height:1.6}
+.booking-features li::before{content:'✦';color:var(--gold);font-size:.55rem;margin-top:.35rem;flex-shrink:0}
+.direct-contact{background:rgba(255,255,255,.04);border:1px solid rgba(200,168,75,.18);border-radius:4px;padding:2rem}
+.direct-title{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+.direct-link{display:flex;align-items:center;gap:1rem;color:rgba(255,255,255,.6);text-decoration:none;font-size:.9rem;font-weight:300;padding:.65rem 0;border-bottom:1px solid rgba(255,255,255,.06);transition:color .3s}
+.direct-link:last-child{border-bottom:none}
+.direct-link:hover{color:var(--gold-light)}
+.direct-link-icon{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:.95rem;flex-shrink:0}
+/* Form */
+.book-form-wrap{background:rgba(255,255,255,.05);border:1px solid rgba(200,168,75,.18);border-radius:4px;padding:3rem;backdrop-filter:blur(10px)}
+.form-head{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--gold-light);margin-bottom:.4rem}
+.form-subhead{font-size:.8rem;color:rgba(255,255,255,.4);font-weight:300;margin-bottom:2rem}
+.fg{margin-bottom:1.4rem}
+.fg label{display:block;font-size:.67rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:.5rem;font-weight:500}
+.fg input,.fg select,.fg textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(200,168,75,.18);padding:.85rem 1rem;color:var(--ivory);font-family:'Jost',sans-serif;font-size:.9rem;font-weight:300;border-radius:2px;outline:none;transition:border .3s}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.2)}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:rgba(200,168,75,.5)}
+.fg select option{background:#3a0a0a;color:var(--ivory)}
+.fg textarea{resize:vertical;min-height:90px}
+.fg-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-note{text-align:center;color:rgba(255,255,255,.25);font-size:.75rem;margin-top:1rem;line-height:1.7}
+
+/* ── TESTIMONIALS ── */
+.test-grid{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.test-card{background:var(--ivory);border:1px solid var(--border);border-radius:4px;padding:2.5rem;position:relative;transition:all .4s;overflow:hidden}
+.test-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--maroon),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.test-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.test-card:hover::before{transform:scaleX(1)}
+.test-qmark{font-family:'Cormorant Garamond',serif;font-size:5rem;color:rgba(200,168,75,.18);line-height:.7;margin-bottom:1rem}
+.test-text{font-size:.9rem;line-height:1.9;color:var(--muted);font-weight:300;font-style:italic;margin-bottom:1.8rem}
+.test-author{display:flex;align-items:center;gap:1rem;padding-top:1.5rem;border-top:1px solid var(--border)}
+.test-av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--gold));display:flex;align-items:center;justify-content:center;color:var(--ivory);font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;flex-shrink:0}
+.test-name{font-family:'Cormorant Garamond',serif;font-size:1.05rem;color:var(--maroon);font-weight:600}
+.test-loc{font-size:.75rem;color:var(--muted)}
+.stars{color:var(--gold);font-size:.75rem}
+
+/* ── CONTACT ── */
+.contact-grid{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;gap:5rem;align-items:start}
+.contact-card{background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:2.5rem;margin-bottom:1.5rem}
+.contact-card-title{font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--maroon);margin-bottom:1.5rem}
+.cm{display:flex;align-items:flex-start;gap:1.2rem;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+.cm:last-child{border-bottom:none}
+.cm-icon{width:42px;height:42px;background:var(--maroon);border-radius:2px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+.cm-lbl{font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.2rem}
+.cm-val{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--maroon);font-weight:500;text-decoration:none;line-height:1.4;display:block;transition:color .3s}
+.cm-val:hover{color:var(--gold)}
+.wa-cta{background:var(--maroon);border-radius:4px;padding:1.8rem;text-align:center}
+.wa-cta-text{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:.8rem}
+/* contact form (light) */
+.cf .fg label{color:var(--muted)}
+.cf .fg input,.cf .fg select,.cf .fg textarea{background:var(--cream);border-color:var(--border);color:var(--charcoal)}
+.cf .fg input::placeholder,.cf .fg textarea::placeholder{color:rgba(44,44,44,.3)}
+.cf .fg input:focus,.cf .fg select:focus,.cf .fg textarea:focus{border-color:var(--maroon)}
+.cf .fg select option{background:var(--ivory);color:var(--charcoal)}
+
+/* ── FAQ ── */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:1.6rem 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.2rem;color:var(--maroon-deep);font-weight:500;gap:2rem;transition:color .3s}
+.faq-q:hover{color:var(--maroon-light)}
+.faq-ico{width:28px;height:28px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem;color:var(--gold);flex-shrink:0;transition:all .3s}
+.faq-item.open .faq-ico{transform:rotate(45deg);background:var(--maroon);border-color:var(--maroon);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-item.open .faq-a{max-height:300px}
+.faq-a p{padding-bottom:1.6rem;font-size:.9rem;line-height:1.9;color:var(--muted);font-weight:300}
+
+/* ── MAP SECTION ── */
+.map-section{padding:5rem 3rem;background:var(--cream)}
+.map-inner{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:1fr 1.5fr;gap:4rem;align-items:center}
+.address-card{background:var(--ivory);border:1px solid var(--border);border-radius:4px;padding:2.5rem}
+.address-title{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:var(--maroon);margin-bottom:1.5rem}
+.address-line{font-size:.95rem;color:var(--mid);line-height:2;font-weight:300}
+.address-bold{font-weight:500;color:var(--charcoal)}
+.map-embed{background:var(--cream2);border:1px solid var(--border);border-radius:4px;height:320px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.map-placeholder{text-align:center;color:var(--muted)}
+.map-placeholder div{font-size:3rem;margin-bottom:1rem}
+.map-placeholder p{font-size:.9rem;font-weight:300}
+
+/* ── CTA BANNER ── */
+.cta-banner{padding:6rem 3rem;background:linear-gradient(135deg,var(--maroon-deep) 0%,var(--maroon) 100%);text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{content:'ॐ';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:28rem;color:rgba(255,255,255,.025);font-family:serif;line-height:1;pointer-events:none}
+.cta-inner{position:relative;max-width:750px;margin:0 auto}
+.cta-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:300;color:var(--gold-light);line-height:1.15;margin-bottom:1.2rem}
+.cta-sub{color:rgba(255,255,255,.55);font-size:.95rem;line-height:1.9;font-weight:300;margin-bottom:2.5rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+/* ── FOOTER ── */
+footer{background:var(--maroon-deep);padding:5rem 3rem 2rem}
+.footer-top{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:4rem;padding-bottom:4rem;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:2.5rem}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--gold-light);font-weight:500;margin-bottom:.8rem}
+.footer-tagline{color:rgba(255,255,255,.4);font-size:.85rem;line-height:1.85;font-weight:300;max-width:270px;margin-bottom:1.5rem}
+.footer-col-title{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:1.2rem}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.footer-links a,.footer-links button{color:rgba(255,255,255,.45);font-size:.85rem;font-weight:300;text-decoration:none;background:none;border:none;cursor:pointer;font-family:'Jost',sans-serif;text-align:left;transition:color .3s;padding:0}
+.footer-links a:hover,.footer-links button:hover{color:var(--gold-light)}
+.social-row{display:flex;gap:.6rem;margin-top:1rem}
+.social-btn{width:34px;height:34px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:.85rem;transition:all .3s}
+.social-btn:hover{background:var(--gold);border-color:var(--gold)}
+.footer-bottom{max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-copy{color:rgba(255,255,255,.25);font-size:.78rem;font-weight:300}
+.footer-om{color:rgba(200,168,75,.35);font-family:'Cormorant Garamond',serif;font-size:1.5rem}
+
+/* ── FLOATING ── */
+.floats{position:fixed;right:1.5rem;bottom:2rem;display:flex;flex-direction:column;gap:.7rem;z-index:999}
+.float-wrap{position:relative;display:flex;align-items:center}
+.float-tip{position:absolute;right:58px;background:var(--charcoal);color:#fff;font-size:.7rem;padding:.35rem .75rem;border-radius:3px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .3s;font-family:'Jost',sans-serif}
+.float-wrap:hover .float-tip{opacity:1}
+.float-btn{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:1.2rem;box-shadow:0 6px 20px rgba(0,0,0,.2);transition:all .3s}
+.float-btn:hover{transform:scale(1.1) translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.float-wa{background:#25D366}
+.float-call{background:var(--maroon)}
+
+/* ── MODAL ── */
+.modal-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:9999;align-items:center;justify-content:center;backdrop-filter:blur(5px)}
+.modal-ov.show{display:flex}
+.modal{background:var(--ivory);padding:3.5rem;max-width:430px;width:90%;border-radius:4px;text-align:center;position:relative;animation:popIn .4s ease}
+@keyframes popIn{from{opacity:0;transform:scale(.88) translateY(24px)}to{opacity:1;transform:scale(1) translateY(0)}}
+.modal-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;font-size:1.5rem;color:var(--muted);cursor:pointer}
+.modal-icon{font-size:3.5rem;margin-bottom:1rem}
+.modal-title{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--maroon);margin-bottom:.7rem}
+.modal-body{color:var(--muted);font-size:.88rem;line-height:1.85;font-weight:300;margin-bottom:2rem}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── LANG DISPLAY ── */
+[data-en],[data-hi],[data-te]{display:none}
+html[data-lang="en"] [data-en]{display:unset}
+html[data-lang="hi"] [data-hi]{display:unset}
+html[data-lang="te"] [data-te]{display:unset}
+.block-en,.block-hi,.block-te{display:none}
+html[data-lang="en"] .block-en{display:block}
+html[data-lang="hi"] .block-hi{display:block}
+html[data-lang="te"] .block-te{display:block}
+/* For flex containers */
+html[data-lang="en"] .flex-en{display:flex}
+html[data-lang="hi"] .flex-hi{display:flex}
+html[data-lang="te"] .flex-te{display:flex}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  .hero-inner{grid-template-columns:1fr;gap:3rem}
+  .hero-card{max-width:480px}
+  .about-grid,.booking-wrap,.contact-grid,.map-inner{grid-template-columns:1fr;gap:3rem}
+  .tab-pane.active{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1fr 1fr;gap:3rem}
+  .test-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  #nav .nav-bar{padding:1rem 1.5rem}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(250,248,243,.97);flex-direction:column;padding:2rem 1.5rem;border-bottom:1px solid var(--border);gap:1.5rem;backdrop-filter:blur(16px)}
+  .nav-links.open{display:flex}
+  .hamburger{display:flex}
+  .hero-inner,.sec,.cta-banner,.map-section,.authority{padding:4rem 1.5rem}
+  .authority-inner{grid-template-columns:repeat(3,1fr)}
+  .auth-item:nth-child(4),.auth-item:nth-child(5){border-top:1px solid rgba(255,255,255,.07)}
+  .tab-pane.active{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr;gap:2rem}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .about-badge{display:none}
+  .fg-row{grid-template-columns:1fr}
+  .lang-btns{display:none}
+  .hero-card{display:none}
+  .footer-sec{padding:4rem 1.5rem}
+  footer{padding:4rem 1.5rem 2rem}
+}
+</style>
+</head>
+<body>
+
+<div id="prog"></div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="nav">
+<div class="nav-bar">
+  <a class="logo" href="#" onclick="showPage('home')">
+    <span class="logo-main">Pandit K. Sri Ram Murthy Sarma</span>
+    <span class="logo-sub">
+      <span data-en>Vedic Spiritual Authority · Kakinada</span>
+      <span data-hi>वैदिक आध्यात्मिक प्राधिकरण · काकीनाडा</span>
+      <span data-te>వేద ఆధ్యాత్మిక ప్రాధికారం · కాకినాడ</span>
+    </span>
+  </a>
+  <ul class="nav-links" id="navlinks">
+    <li><a href="#" onclick="showPage('home')"><span data-en>Home</span><span data-hi>होम</span><span data-te>హోమ్</span></a></li>
+    <li><a href="#" onclick="showPage('about')"><span data-en>About</span><span data-hi>परिचय</span><span data-te>గురించి</span></a></li>
+    <li><a href="#" onclick="showPage('services')"><span data-en>Services</span><span data-hi>सेवाएँ</span><span data-te>సేవలు</span></a></li>
+    <li><a href="#" onclick="showPage('booking')"><span data-en>Book Session</span><span data-hi>बुकिंग</span><span data-te>బుకింగ్</span></a></li>
+    <li><a href="#" onclick="showPage('contact')"><span data-en>Contact</span><span data-hi>संपर्क</span><span data-te>సంప్రదించు</span></a></li>
+    <li><a href="#" class="nav-book" onclick="showPage('booking')"><span data-en>Book Now</span><span data-hi>अभी बुक करें</span><span data-te>ఇప్పుడు బుక్</span></a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:.5rem">
+    <div class="lang-btns">
+      <button class="lang-btn active" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('hi')">हिं</button>
+      <button class="lang-btn" onclick="setLang('te')">తె</button>
+    </div>
+    <button class="hamburger" onclick="document.getElementById('navlinks').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</div>
+</nav>
+
+<!-- ═══════════════ HOME PAGE ═══════════════ -->
+<div id="page-home" class="page active">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-mandala">
+    <svg viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="200" cy="200" r="190" stroke="#7B1D1D" stroke-width="1"/>
+      <circle cx="200" cy="200" r="150" stroke="#C8A84B" stroke-width="0.5"/>
+      <circle cx="200" cy="200" r="110" stroke="#7B1D1D" stroke-width="1"/>
+      <circle cx="200" cy="200" r="70" stroke="#C8A84B" stroke-width="0.5"/>
+      <circle cx="200" cy="200" r="30" stroke="#7B1D1D" stroke-width="1"/>
+      <path d="M200 10 L200 390 M10 200 L390 200 M200 10 L390 200 L200 390 L10 200 Z" stroke="#7B1D1D" stroke-width="0.5" opacity=".5"/>
+      <path d="M200 60 L340 200 L200 340 L60 200 Z" stroke="#C8A84B" stroke-width="0.5" opacity=".4"/>
+      <path d="M200 60 L260 140 L340 200 L260 260 L200 340 L140 260 L60 200 L140 140 Z" stroke="#7B1D1D" stroke-width="0.5" opacity=".3"/>
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-kicker">
+        <div class="hero-kicker-line"></div>
+        <span data-en>Master of All Four Vedas · Kakinada, AP</span>
+        <span data-hi>चारों वेदों के महापंडित · काकीनाडा, AP</span>
+        <span data-te>నాలుగు వేదాల పండితుడు · కాకినాడ, AP</span>
+      </div>
+      <h1 class="hero-h1">
+        <span data-en>Ancient Wisdom,<em>Divine Guidance</em></span>
+        <span data-hi>प्राचीन ज्ञान,<em style="display:block">दिव्य मार्गदर्शन</em></span>
+        <span data-te>పురాతన జ్ఞానం,<em style="display:block">దివ్య మార్గదర్శనం</em></span>
+      </h1>
+      <div class="hero-name">Pandit Kandala Sri Ram Murthy Sarma</div>
+      <p class="hero-tagline">
+        <span data-en>A living custodian of Rigveda, Yajurveda, Samaveda & Atharvaveda. Performing all sacred rituals from birth to liberation — with 10,000+ souls guided across India and worldwide.</span>
+        <span data-hi>ऋग्वेद, यजुर्वेद, सामवेद और अथर्ववेद के जीवंत संरक्षक। जन्म से मोक्ष तक सभी पवित्र संस्कार — भारत और विश्व में 10,000+ आत्माओं को मार्गदर्शन।</span>
+        <span data-te>ఋగ్వేద, యజుర్వేద, సామవేద మరియు అథర్వణవేద యొక్క జీవించిన సంరక్షకుడు। జనన నుండి మోక్షం వరకు అన్ని పవిత్ర కర్మలు — భారతదేశం మరియు ప్రపంచవ్యాప్తంగా 10,000+ ఆత్మలకు మార్గదర్శనం.</span>
+      </p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#" onclick="showPage('booking')">
+          <span data-en>Book a Consultation ✦</span>
+          <span data-hi>परामर्श बुक करें ✦</span>
+          <span data-te>సంప్రదింపు బుక్ చేయండి ✦</span>
+        </a>
+        <a class="btn btn-wa" href="https://wa.me/919949859132?text=Namaste%20Panditji" target="_blank">💬 WhatsApp</a>
+        <a class="btn btn-outline" href="#" onclick="showPage('about')">
+          <span data-en>Know Panditji</span>
+          <span data-hi>पंडितजी को जानें</span>
+          <span data-te>పండితుల గురించి</span>
+        </a>
+      </div>
+      <div class="hero-langs-pill">
+        <span class="lang-pill">English</span>
+        <span class="lang-pill">తెలుగు</span>
+        <span class="lang-pill">हिन्दी</span>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-inner">
+        <div class="hero-card-accent"></div>
+        <div class="portrait-circle">🕉️</div>
+        <div class="hero-card-name">Pandit K. Sri Ram Murthy Sarma</div>
+        <div class="hero-card-title">
+          <span data-en>Pandit in All Four Vedas</span>
+          <span data-hi>चारों वेदों के पंडित</span>
+          <span data-te>నాలుగు వేదాలలో పండితుడు</span>
+        </div>
+        <div class="vedas-grid">
+          <div class="veda-tag">Rig Veda ✦</div>
+          <div class="veda-tag">Yajur Veda ✦</div>
+          <div class="veda-tag">Sama Veda ✦</div>
+          <div class="veda-tag">Atharva Veda ✦</div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-item"><div class="stat-num" id="c1">0</div><div class="stat-lbl">Clients</div></div>
+          <div class="stat-item"><div class="stat-num">4</div><div class="stat-lbl">Vedas</div></div>
+          <div class="stat-item"><div class="stat-num">40+</div><div class="stat-lbl">Years</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTHORITY STRIP -->
+<div class="authority">
+  <div class="authority-inner">
+    <div class="auth-item"><div class="auth-num" data-target="10000">0</div><div class="auth-lbl"><span data-en>Clients Blessed</span><span data-hi>संस्कार किए</span><span data-te>ఆశీర్వదించిన భక్తులు</span></div></div>
+    <div class="auth-item"><div class="auth-num">4</div><div class="auth-lbl"><span data-en>Vedas Mastered</span><span data-hi>वेद ज्ञाता</span><span data-te>నాలుగు వేదాలు</span></div></div>
+    <div class="auth-item"><div class="auth-num">40+</div><div class="auth-lbl"><span data-en>Years of Devotion</span><span data-hi>वर्षों की सेवा</span><span data-te>సేవా వర్షాలు</span></div></div>
+    <div class="auth-item"><div class="auth-num">50+</div><div class="auth-lbl"><span data-en>Types of Rituals</span><span data-hi>संस्कार प्रकार</span><span data-te>కర్మ రకాలు</span></div></div>
+    <div class="auth-item"><div class="auth-num">🌍</div><div class="auth-lbl"><span data-en>Worldwide Online</span><span data-hi>ऑनलाइन विश्वव्यापी</span><span data-te>ప్రపంచవ్యాప్తంగా</span></div></div>
+  </div>
+</div>
+
+<!-- SERVICES PREVIEW HOME -->
+<section class="sec">
+  <div class="sec-head reveal">
+    <div class="eyebrow"><span data-en>Sacred Services</span><span data-hi>पवित्र सेवाएँ</span><span data-te>పవిత్ర సేవలు</span></div>
+    <h2 class="sec-title">
+      <span data-en>From Birth to Liberation —<em>Every Sacred Moment</em></span>
+      <span data-hi>जन्म से मोक्ष तक —<em>हर पवित्र क्षण</em></span>
+      <span data-te>జననం నుండి మోక్షం వరకు —<em>ప్రతి పవిత్ర క్షణం</em></span>
+    </h2>
+    <p class="sec-sub">
+      <span data-en>Panditji performs every ritual that the Vedic tradition mandates — from the moment of birth to the final rites. No ceremony is too small. No ritual too complex.</span>
+      <span data-hi>पंडितजी हर वैदिक संस्कार करते हैं — जन्म से अंतिम संस्कार तक।</span>
+      <span data-te>పండితుడు జన్మ నుండి అంతిమ సంస్కారం వరకు ప్రతి వేద కర్మ నిర్వహిస్తారు.</span>
+    </p>
+  </div>
+  <!-- Preview grid — 6 cards -->
+  <div style="max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border)" class="reveal">
+    <div class="svc-card"><span class="svc-icon">🔥</span><h3 class="svc-title">Puja & Homam</h3><p class="svc-te">పూజ & హోమం</p><p class="svc-desc">All Vedic pujas, havans, and fire rituals conducted with four-Veda recitation — from Satyanarayan to Navgraha.</p></div>
+    <div class="svc-card"><span class="svc-icon">🔭</span><h3 class="svc-title">Vedic Astrology</h3><p class="svc-te">జ్యోతిషం</p><p class="svc-desc">Parashari & Jaimini Jyotisha — accurate life readings, dasha analysis, transit predictions and remedies.</p></div>
+    <div class="svc-card"><span class="svc-icon">🏡</span><h3 class="svc-title">Vaastu Shastra</h3><p class="svc-te">వాస్తు శాస్త్రం</p><p class="svc-desc">Complete Vaastu analysis for home, office, plot — align your space with the five cosmic elements.</p></div>
+    <div class="svc-card"><span class="svc-icon">👶</span><h3 class="svc-title">Birth Rituals</h3><p class="svc-te">జనన కర్మలు</p><p class="svc-desc">Jatakarma, Namakarana, Annaprashana, Chudakarana — every sacrament from birth to childhood.</p></div>
+    <div class="svc-card"><span class="svc-icon">💑</span><h3 class="svc-title">Marriage & Compatibility</h3><p class="svc-te">వివాహం & కులం</p><p class="svc-desc">Kundali Milan, vivah muhurta selection, and complete marriage ceremony with Vedic mantras.</p></div>
+    <div class="svc-card"><span class="svc-icon">🕊️</span><h3 class="svc-title">Antim Sanskar</h3><p class="svc-te">అంత్యక్రియలు</p><p class="svc-desc">Antyesti, Shraddha, Masikam, Abdikam, Pitru Tarpan — all death rites performed with full Vedic procedure.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:3rem" class="reveal">
+    <a class="btn btn-primary" href="#" onclick="showPage('services')">
+      <span data-en>View All 50+ Services →</span>
+      <span data-hi>सभी 50+ सेवाएँ देखें →</span>
+      <span data-te>అన్ని 50+ సేవలు చూడండి →</span>
+    </a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec sec-alt">
+  <div class="sec-head reveal">
+    <div class="eyebrow"><span data-en>Testimonials</span><span data-hi>अनुभव</span><span data-te>అనుభవాలు</span></div>
+    <h2 class="sec-title"><span data-en>Lives <em>Transformed</em></span><span data-hi>बदलती <em>जिंदगियाँ</em></span><span data-te>మారిన <em>జీవితాలు</em></span></h2>
+    <p class="sec-sub"><span data-en>More than 10,000 families have experienced the depth of Panditji's knowledge and the power of authentic Vedic ritual.</span><span data-hi>10,000 से अधिक परिवारों ने पंडितजी के ज्ञान का अनुभव किया।</span><span data-te>10,000 కుటుంబాలకు పండితుల వేద జ్ఞానం అనుభవమైంది.</span></p>
+  </div>
+  <div class="test-grid reveal">
+    <div class="test-card"><div class="test-qmark">"</div><p class="test-text">Panditji's Kundali reading was unlike anything I had experienced. He identified issues in my career and relationships that no one else could see. I followed his guidance and within 3 months everything shifted.</p><div class="test-author"><div class="test-av">R</div><div><div class="stars">★★★★★</div><div class="test-name">Rajesh Varma</div><div class="test-loc">Hyderabad, Telangana</div></div></div></div>
+    <div class="test-card"><div class="test-qmark">"</div><p class="test-text">We contacted Panditji for our Griha Pravesh from Dubai. He performed the complete ceremony virtually with mantras from all four Vedas. Our family felt the divine presence — truly extraordinary.</p><div class="test-author"><div class="test-av">P</div><div><div class="stars">★★★★★</div><div class="test-name">Priya Nair</div><div class="test-loc">Dubai, UAE</div></div></div></div>
+    <div class="test-card"><div class="test-qmark">"</div><p class="test-text">Panditji performed the Shraddha ceremony for my father with such reverence and precision. He explained every step in Telugu. We felt at peace knowing our father received proper Vedic rites.</p><div class="test-author"><div class="test-av">S</div><div><div class="stars">★★★★★</div><div class="test-name">Suresh Reddy</div><div class="test-loc">Kakinada, AP</div></div></div></div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner reveal">
+  <div class="cta-inner">
+    <div class="eyebrow" style="justify-content:center"><span data-en>Begin Your Journey</span><span data-hi>यात्रा आरंभ करें</span><span data-te>మీ యాత్ర ప్రారంభించండి</span></div>
+    <h2 class="cta-title"><span data-en>Clarity Awaits.<em style="display:block;font-style:italic">Are You Ready?</em></span><span data-hi>स्पष्टता का इंतजार है।<em style="display:block;font-style:italic">क्या आप तैयार हैं?</em></span><span data-te>స్పష్టత వేచి ఉంది.<em style="display:block;font-style:italic">మీరు సిద్ధంగా ఉన్నారా?</em></span></h2>
+    <p class="cta-sub"><span data-en>Schedule a personal consultation with Panditji and receive the Vedic guidance your life has been seeking.</span><span data-hi>पंडितजी के साथ व्यक्तिगत परामर्श बुक करें।</span><span data-te>పండితుడు యొక్క వ్యక్తిగత సంప్రదింపు బుక్ చేయండి.</span></p>
+    <div class="cta-btns">
+      <a class="btn btn-gold" href="#" onclick="showPage('booking')"><span data-en>Book a Session ✦</span><span data-hi>सत्र बुक करें ✦</span><span data-te>సెషన్ బుక్ చేయండి ✦</span></a>
+      <a class="btn btn-wa" href="https://wa.me/919949859132" target="_blank">💬 WhatsApp Panditji</a>
+      <a class="btn btn-outline-light" href="tel:+919949859132">📞 Call Now</a>
+    </div>
+  </div>
+</div>
+
+</div><!-- end home -->
+
+<!-- ═══════════════ ABOUT PAGE ═══════════════ -->
+<div id="page-about" class="page">
+<section class="sec">
+  <div class="about-grid">
+    <div class="about-img-wrap">
+      <div class="about-corner tl"></div>
+      <div class="about-img-box"><div class="about-placeholder">🕉️</div></div>
+      <div class="about-corner br"></div>
+      <div class="about-badge">"The Vedas are not religion — they are the science of life itself."</div>
+    </div>
+    <div class="about-content">
+      <div class="sec-head left">
+        <div class="eyebrow left"><span data-en>About Panditji</span><span data-hi>पंडितजी के बारे में</span><span data-te>పండితుడి గురించి</span></div>
+        <h2 class="sec-title"><span data-en>A Life Devoted to <em>Vedic Knowledge</em></span><span data-hi>वैदिक ज्ञान को <em>समर्पित जीवन</em></span><span data-te>వేద జ్ఞానానికి <em>అంకితమైన జీవనం</em></span></h2>
+      </div>
+      <p class="about-body"><span data-en>Pandit Kandala Sri Ram Murthy Sarma is one of the rarest living masters — a Pandit who has achieved complete proficiency in <strong>all four Vedas</strong>: Rigveda, Yajurveda, Samaveda, and Atharvaveda. Born and raised in Kakinada, Andhra Pradesh, his entire life has been a testament to Vedic tradition.</span><span data-hi>पंडित कंदला श्री राम मूर्ति शर्मा एक दुर्लभ विद्वान हैं — चारों वेदों में पारंगत। काकीनाडा, आंध्र प्रदेश में जन्मे और पले-बढ़े।</span><span data-te>పండిత కందల శ్రీ రామ మూర్తి శర్మ అరుదైన జీవంతమైన ఆచార్యుడు — నాలుగు వేదాలలో పూర్ణ నిపుణత సాధించిన పండితుడు. కాకినాడ, ఆంధ్రప్రదేశ్‌లో జన్మించారు.</span></p>
+      <p class="about-body"><span data-en>Over 40+ years of dedicated practice, he has guided more than 10,000 families across all of life's sacred transitions — from Jatakarma at birth to Antyesti at death, and every sacrament in between. He is equally at home performing an intimate family puja or a grand Havan yagna.</span><span data-hi>40+ वर्षों की साधना में 10,000 परिवारों का मार्गदर्शन — जन्म से मृत्यु तक हर संस्कार।</span><span data-te>40+ సంవత్సరాల సాధనలో 10,000 కుటుంబాలకు మార్గదర్శనం — జన్మ నుండి మోక్షం వరకు.</span></p>
+      <p class="about-body"><span data-en>Now, for the first time, Panditji's guidance is available worldwide through online consultations — bringing the full depth of authentic Vedic tradition to your home, wherever you are.</span><span data-hi>अब पहली बार, पंडितजी की सेवाएँ ऑनलाइन विश्वव्यापी उपलब्ध हैं।</span><span data-te>ఇప్పుడు మొదటిసారిగా, పండితుల సేవలు ఆన్‌లైన్‌లో ప్రపంచవ్యాప్తంగా అందుబాటులో ఉన్నాయి.</span></p>
+      <div class="veda-pills">
+        <div class="vpill">Rigveda ✦</div>
+        <div class="vpill">Yajurveda ✦</div>
+        <div class="vpill">Samaveda ✦</div>
+        <div class="vpill">Atharvaveda ✦</div>
+      </div>
+      <div class="values-row">
+        <div class="val-item"><div class="val-icon">🌿</div><div class="val-title">Authenticity</div><div class="val-desc">Every ritual follows classical Vedic texts — never diluted.</div></div>
+        <div class="val-item"><div class="val-icon">🧘</div><div class="val-title">Compassion</div><div class="val-desc">Every person received with dignity and without judgement.</div></div>
+        <div class="val-item"><div class="val-icon">🔮</div><div class="val-title">Precision</div><div class="val-desc">Astronomical calculations and timings done with exactness.</div></div>
+        <div class="val-item"><div class="val-icon">🌍</div><div class="val-title">Accessibility</div><div class="val-desc">Ancient wisdom now global — online with no barriers.</div></div>
+      </div>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem">
+        <a class="btn btn-primary" href="#" onclick="showPage('booking')"><span data-en>Book Consultation ✦</span><span data-hi>परामर्श बुक करें</span><span data-te>సంప్రదింపు బుక్</span></a>
+        <a class="btn btn-wa" href="https://wa.me/919949859132" target="_blank">💬 WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════ SERVICES PAGE ═══════════════ -->
+<div id="page-services" class="page">
+<section class="sec">
+  <div class="sec-head reveal">
+    <div class="eyebrow"><span data-en>Complete Service List</span><span data-hi>पूर्ण सेवा सूची</span><span data-te>పూర్తి సేవా జాబితా</span></div>
+    <h2 class="sec-title"><span data-en>Every Sacred Ritual,<em>Performed Perfectly</em></span><span data-hi>हर पवित्र संस्कार,<em>सम्पूर्ण विधि से</em></span><span data-te>ప్రతి పవిత్ర కర్మ,<em>పరిపూర్ణంగా నిర్వహించబడింది</em></span></h2>
+    <p class="sec-sub"><span data-en>Panditji can perform any ritual from the Vedic tradition. Below are the major categories. Don't see yours? Contact us — if it's Vedic, Panditji can do it.</span><span data-hi>पंडितजी किसी भी वैदिक संस्कार को कर सकते हैं।</span><span data-te>పండితుడు ఏ వేద కర్మ అయినా నిర్వహించగలరు.</span></p>
+  </div>
+  <div class="services-tabs">
+    <div class="tab-nav">
+      <button class="tab-btn active" onclick="showTab('pujas')"><span data-en>Pujas & Homas</span><span data-hi>पूजा & होम</span><span data-te>పూజలు & హోమాలు</span></button>
+      <button class="tab-btn" onclick="showTab('birth')"><span data-en>Birth Rites</span><span data-hi>जन्म संस्कार</span><span data-te>జనన కర్మలు</span></button>
+      <button class="tab-btn" onclick="showTab('marriage')"><span data-en>Marriage & Vivah</span><span data-hi>विवाह</span><span data-te>వివాహం</span></button>
+      <button class="tab-btn" onclick="showTab('death')"><span data-en>Death & Shraddha</span><span data-hi>अंत्येष्टि & श्राद्ध</span><span data-te>అంత్యక్రియలు & శ్రాద్ధం</span></button>
+      <button class="tab-btn" onclick="showTab('astro')"><span data-en>Astrology & Vaastu</span><span data-hi>ज्योतिष & वास्तु</span><span data-te>జ్యోతిషం & వాస్తు</span></button>
+      <button class="tab-btn" onclick="showTab('other')"><span data-en>Other Rituals</span><span data-hi>अन्य संस्कार</span><span data-te>ఇతర కర్మలు</span></button>
+    </div>
+
+    <!-- PUJAS & HOMAS -->
+    <div class="tab-pane active" id="tab-pujas">
+      <div class="svc-card"><span class="svc-icon">🔥</span><h3 class="svc-title">Satyanarayan Puja</h3><p class="svc-te">సత్యనారాయణ వ్రతం</p><p class="svc-desc">The most auspicious of all Vratas — performed for prosperity, well-being and fulfillment of wishes. Complete puja with Katha and prasad.</p><div class="svc-tags"><span class="svc-tag">Online</span><span class="svc-tag">In-Person</span><span class="svc-tag">Home Visit</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌺</span><h3 class="svc-title">Lakshmi Puja</h3><p class="svc-te">లక్ష్మీ పూజ</p><p class="svc-desc">Sri Lakshmi Puja for wealth, prosperity and abundance. Performed on Fridays, Diwali or as needed with full Vedic procedure.</p><div class="svc-tags"><span class="svc-tag">Online</span><span class="svc-tag">In-Person</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🐘</span><h3 class="svc-title">Ganapati Homam</h3><p class="svc-te">గణపతి హోమం</p><p class="svc-desc">Invocation of Lord Ganesha before major events, businesses or endeavors. Removes obstacles and bestows auspiciousness.</p><div class="svc-tags"><span class="svc-tag">Online</span><span class="svc-tag">In-Person</span><span class="svc-tag">Business Opening</span></div></div>
+      <div class="svc-card"><span class="svc-icon">⭐</span><h3 class="svc-title">Navgraha Shanti</h3><p class="svc-te">నవగ్రహ శాంతి</p><p class="svc-desc">Propitiation of all nine planets through specific mantras, yantras and fire rituals. Reduces malefic planetary effects.</p><div class="svc-tags"><span class="svc-tag">Havan</span><span class="svc-tag">Puja</span><span class="svc-tag">Yantra</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🐍</span><h3 class="svc-title">Rahu-Ketu Parihara</h3><p class="svc-te">రాహు-కేతు పరిహారం</p><p class="svc-desc">Special rituals and pujas to mitigate the shadow planet effects causing confusion, delays and obstacles in life.</p><div class="svc-tags"><span class="svc-tag">Dosha Removal</span><span class="svc-tag">Online</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🕌</span><h3 class="svc-title">Griha Pravesh</h3><p class="svc-te">గృహ ప్రవేశం</p><p class="svc-desc">Complete house-warming ceremony with Vaastu Shanti, Navgraha Puja and sacred fire — consecrating your new home with divine protection.</p><div class="svc-tags"><span class="svc-tag">Vaastu Shanti</span><span class="svc-tag">Muhurta</span><span class="svc-tag">Full Ceremony</span></div></div>
+      <div class="svc-card"><span class="svc-icon">💼</span><h3 class="svc-title">Vyapara Pooja</h3><p class="svc-te">వ్యాపార పూజ</p><p class="svc-desc">Business inauguration puja for shops, offices, factories and startups — invoking prosperity and removing obstacles from your venture.</p><div class="svc-tags"><span class="svc-tag">Shop Opening</span><span class="svc-tag">Office</span><span class="svc-tag">Online</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌙</span><h3 class="svc-title">Devata Kalyanam</h3><p class="svc-te">దేవతా కళ్యాణం</p><p class="svc-desc">Sacred marriage ceremonies for presiding deities at home shrines or temples — a deeply auspicious ritual for family wellbeing.</p><div class="svc-tags"><span class="svc-tag">Temple</span><span class="svc-tag">Home</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🪔</span><h3 class="svc-title">Sahasranama Archana</h3><p class="svc-te">సహస్రనామ అర్చన</p><p class="svc-desc">Recitation of 1000 names of any deity — Lalitha, Vishnu, Shiva — with complete floral offering and mantras.</p><div class="svc-tags"><span class="svc-tag">Any Deity</span><span class="svc-tag">Online</span></div></div>
+    </div>
+
+    <!-- BIRTH RITES -->
+    <div class="tab-pane" id="tab-birth">
+      <div class="svc-card"><span class="svc-icon">👶</span><h3 class="svc-title">Jatakarma</h3><p class="svc-te">జాతకర్మ</p><p class="svc-desc">The first sacrament — performed immediately after birth. Vedic rites welcoming the newborn into the world and invoking divine blessings.</p><div class="svc-tags"><span class="svc-tag">New Birth</span><span class="svc-tag">First Sacrament</span></div></div>
+      <div class="svc-card"><span class="svc-icon">📛</span><h3 class="svc-title">Namakarana</h3><p class="svc-te">నామకరణం</p><p class="svc-desc">The sacred naming ceremony for the newborn. Performed on the 11th or 12th day, with Vedic mantras and astrological name selection.</p><div class="svc-tags"><span class="svc-tag">Naming</span><span class="svc-tag">11th Day</span><span class="svc-tag">Astrological</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🍚</span><h3 class="svc-title">Annaprashana</h3><p class="svc-te">అన్నప్రాశన</p><p class="svc-desc">The first-feeding ceremony for infants — introducing solid food with prayers for health, intelligence and long life.</p><div class="svc-tags"><span class="svc-tag">6th Month</span><span class="svc-tag">Family Ceremony</span></div></div>
+      <div class="svc-card"><span class="svc-icon">✂️</span><h3 class="svc-title">Chudakarana</h3><p class="svc-te">చూడకరణ</p><p class="svc-desc">The first tonsure (hair-cutting) ceremony — one of the most significant childhood sacraments in Vedic tradition.</p><div class="svc-tags"><span class="svc-tag">Hair Ceremony</span><span class="svc-tag">Temple or Home</span></div></div>
+      <div class="svc-card"><span class="svc-icon">📚</span><h3 class="svc-title">Vidyarambham</h3><p class="svc-te">విద్యారంభం</p><p class="svc-desc">Auspicious initiation of learning — the child's first writing ceremony. Performed with invocation of Goddess Saraswati.</p><div class="svc-tags"><span class="svc-tag">Education</span><span class="svc-tag">Saraswati Puja</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🧵</span><h3 class="svc-title">Upanayanam</h3><p class="svc-te">ఉపనయనం</p><p class="svc-desc">The sacred thread ceremony — initiation into Vedic study. A major sacrament with full Vedic procedure, Gayatri mantra initiation.</p><div class="svc-tags"><span class="svc-tag">Sacred Thread</span><span class="svc-tag">Major Ceremony</span><span class="svc-tag">Multi-Day</span></div></div>
+    </div>
+
+    <!-- MARRIAGE -->
+    <div class="tab-pane" id="tab-marriage">
+      <div class="svc-card"><span class="svc-icon">📜</span><h3 class="svc-title">Kundali Milan</h3><p class="svc-te">కులం మిలన్</p><p class="svc-desc">Complete 36-point Ashtakoot matching with Mangal Dosha analysis, Navamsa compatibility and detailed relationship guidance.</p><div class="svc-tags"><span class="svc-tag">Both Charts</span><span class="svc-tag">Online</span><span class="svc-tag">Dosha Check</span></div></div>
+      <div class="svc-card"><span class="svc-icon">⏰</span><h3 class="svc-title">Vivah Muhurtam</h3><p class="svc-te">వివాహ ముహూర్తం</p><p class="svc-desc">Astrological selection of the most auspicious date and time for your wedding. Based on both horoscopes, panchang and planetary positions.</p><div class="svc-tags"><span class="svc-tag">Date Selection</span><span class="svc-tag">Panchang</span><span class="svc-tag">Both Charts</span></div></div>
+      <div class="svc-card"><span class="svc-icon">💍</span><h3 class="svc-title">Vivah Ceremony</h3><p class="svc-te">వివాహ కర్మ</p><p class="svc-desc">Complete Vedic marriage ceremony with Saptapadi, Mangalsutra and all traditional rites. Performed with mantras from all four Vedas.</p><div class="svc-tags"><span class="svc-tag">Full Ceremony</span><span class="svc-tag">4-Veda</span><span class="svc-tag">Multi-Day</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌺</span><h3 class="svc-title">Engagement (Nischitartham)</h3><p class="svc-te">నిశ్చితార్థం</p><p class="svc-desc">The formal engagement ceremony with Vedic blessings, ring exchange and family puja — performed with proper Vedic procedure.</p><div class="svc-tags"><span class="svc-tag">Engagement</span><span class="svc-tag">Family Ceremony</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🎊</span><h3 class="svc-title">Seemantham</h3><p class="svc-te">సీమంతం</p><p class="svc-desc">The baby shower ceremony for expectant mothers — performed in the 5th, 7th or 9th month for the health of mother and child.</p><div class="svc-tags"><span class="svc-tag">Pregnancy</span><span class="svc-tag">Baby Shower</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🔄</span><h3 class="svc-title">Sashtiabdapoorthi</h3><p class="svc-te">షష్ఠిపూర్తి</p><p class="svc-desc">60th birthday celebration — a major life milestone in Vedic tradition celebrated with special puja, havan and blessings.</p><div class="svc-tags"><span class="svc-tag">60th Birthday</span><span class="svc-tag">Major Ceremony</span></div></div>
+    </div>
+
+    <!-- DEATH & SHRADDHA -->
+    <div class="tab-pane" id="tab-death">
+      <div class="svc-card"><span class="svc-icon">🕊️</span><h3 class="svc-title">Antyesti (Last Rites)</h3><p class="svc-te">అంత్యేష్టి</p><p class="svc-desc">Complete Vedic funeral rites — from the moment of death through cremation. Conducted with full Vedic mantra recitation for peaceful departure of the soul.</p><div class="svc-tags"><span class="svc-tag">Urgent</span><span class="svc-tag">Full Rites</span><span class="svc-tag">24/7</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌊</span><h3 class="svc-title">Asthi Visarjan</h3><p class="svc-te">అస్థి నిమజ్జనం</p><p class="svc-desc">Sacred immersion of ashes in holy waters (Godavari, Ganga or sea) with proper Vedic mantras and Tarpan for the departed soul's peace.</p><div class="svc-tags"><span class="svc-tag">River Ceremony</span><span class="svc-tag">Tarpan</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🍱</span><h3 class="svc-title">Masikam</h3><p class="svc-te">మాసికం</p><p class="svc-desc">Monthly death anniversary rituals — performed every month in the first year after death, ensuring the soul's peaceful journey.</p><div class="svc-tags"><span class="svc-tag">Monthly</span><span class="svc-tag">First Year</span></div></div>
+      <div class="svc-card"><span class="svc-icon">📅</span><h3 class="svc-title">Taddinam / Tithi</h3><p class="svc-te">తద్దినం</p><p class="svc-desc">Annual death anniversary (Shraddha) performed on the tithi of death — one of the most important Pitru ceremonies.</p><div class="svc-tags"><span class="svc-tag">Annual</span><span class="svc-tag">Pitru</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🏺</span><h3 class="svc-title">Abdikam</h3><p class="svc-te">అబ్దికం</p><p class="svc-desc">Annual Shraddha performed on the same tithi each year — an essential Pitru ceremony for ancestral blessings and family wellbeing.</p><div class="svc-tags"><span class="svc-tag">Yearly</span><span class="svc-tag">Ancestral</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🙏</span><h3 class="svc-title">Pitru Tarpan</h3><p class="svc-te">పితృ తర్పణం</p><p class="svc-desc">Offering of water and sesame to ancestors during Pitru Paksha or on death anniversaries — essential for removing Pitru Dosha.</p><div class="svc-tags"><span class="svc-tag">Pitru Paksha</span><span class="svc-tag">Dosha Removal</span><span class="svc-tag">River</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🔔</span><h3 class="svc-title">Shraddha Ceremony</h3><p class="svc-te">శ్రాద్ధ కర్మ</p><p class="svc-desc">Complete Shraddha ceremony for ancestors — performed during Amavasya, Pitru Paksha, or on request for ancestral peace and family blessings.</p><div class="svc-tags"><span class="svc-tag">Pitru Paksha</span><span class="svc-tag">Amavasya</span><span class="svc-tag">Online</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌀</span><h3 class="svc-title">Punyahavachanam</h3><p class="svc-te">పుణ్యాహవాచనం</p><p class="svc-desc">Purification ritual performed after birth, death or pollution — cleansing the home and family with sacred mantras and water.</p><div class="svc-tags"><span class="svc-tag">Purification</span><span class="svc-tag">After Death</span><span class="svc-tag">After Birth</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🕯️</span><h3 class="svc-title">Ekoddishta Shraddha</h3><p class="svc-te">ఏకోద్దిష్ట శ్రాద్ధం</p><p class="svc-desc">Individual Shraddha for a specific deceased person — performed with personalized rituals for their peace and liberation.</p><div class="svc-tags"><span class="svc-tag">Individual</span><span class="svc-tag">Specialized</span></div></div>
+    </div>
+
+    <!-- ASTROLOGY & VAASTU -->
+    <div class="tab-pane" id="tab-astro">
+      <div class="svc-card"><span class="svc-icon">🔭</span><h3 class="svc-title">Vedic Astrology</h3><p class="svc-te">జ్యోతిష్యం</p><p class="svc-desc">Full horoscope reading using Parashari and Jaimini systems. Covers career, marriage, health, finance and spiritual path with dasha analysis.</p><div class="svc-tags"><span class="svc-tag">Online</span><span class="svc-tag">60 min</span><span class="svc-tag">Written Report</span></div></div>
+      <div class="svc-card"><span class="svc-icon">📜</span><h3 class="svc-title">Kundali / Birth Chart</h3><p class="svc-te">జన్మపత్రిక</p><p class="svc-desc">Detailed birth chart analysis revealing life themes, karmic patterns, strengths and challenges. Includes Navamsa and divisional charts.</p><div class="svc-tags"><span class="svc-tag">Birth Time</span><span class="svc-tag">PDF Report</span><span class="svc-tag">Online</span></div></div>
+      <div class="svc-card"><span class="svc-icon">⏰</span><h3 class="svc-title">Muhurtham Selection</h3><p class="svc-te">ముహూర్తం</p><p class="svc-desc">Auspicious time selection for any major event — marriage, business, travel, surgery, property purchase — based on Vedic astrology.</p><div class="svc-tags"><span class="svc-tag">Any Event</span><span class="svc-tag">Panchang</span><span class="svc-tag">Online</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🏡</span><h3 class="svc-title">Vaastu — Residential</h3><p class="svc-te">గృహ వాస్తు</p><p class="svc-desc">Complete Vaastu analysis of your home — room placement, directions, energy flows — with practical remedies for harmony and prosperity.</p><div class="svc-tags"><span class="svc-tag">Floor Plan</span><span class="svc-tag">Online</span><span class="svc-tag">Detailed Report</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🏢</span><h3 class="svc-title">Vaastu — Commercial</h3><p class="svc-te">వ్యాపార వాస్తు</p><p class="svc-desc">Vaastu for offices, factories, shops and commercial spaces — aligning your business environment for growth, harmony and success.</p><div class="svc-tags"><span class="svc-tag">Office</span><span class="svc-tag">Factory</span><span class="svc-tag">Shop</span></div></div>
+      <div class="svc-card"><span class="svc-icon">💊</span><h3 class="svc-title">Medical Astrology</h3><p class="svc-te">వైద్య జ్యోతిషం</p><p class="svc-desc">Analysis of planetary influences on health — identifying vulnerable periods, health challenges and astrological remedies for wellbeing.</p><div class="svc-tags"><span class="svc-tag">Health</span><span class="svc-tag">Planetary</span><span class="svc-tag">Online</span></div></div>
+    </div>
+
+    <!-- OTHER RITUALS -->
+    <div class="tab-pane" id="tab-other">
+      <div class="svc-card"><span class="svc-icon">🌾</span><h3 class="svc-title">Navagraha Homa</h3><p class="svc-te">నవగ్రహ హోమం</p><p class="svc-desc">Fire ritual invoking all nine planetary deities — one of the most powerful remedial rituals for balancing planetary energies.</p><div class="svc-tags"><span class="svc-tag">Fire Ritual</span><span class="svc-tag">Remedial</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🏞️</span><h3 class="svc-title">Bhoomi Puja</h3><p class="svc-te">భూమి పూజ</p><p class="svc-desc">Consecration of land before construction — inviting Earth's blessings and removing Vaastu doshas from the plot before building.</p><div class="svc-tags"><span class="svc-tag">Construction</span><span class="svc-tag">Plot</span><span class="svc-tag">Pre-Build</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌟</span><h3 class="svc-title">Navaratri Puja</h3><p class="svc-te">నవరాత్రి పూజ</p><p class="svc-desc">9-night celebrations of the Goddess with daily pujas, homas and devotional recitations — for family protection and divine blessings.</p><div class="svc-tags"><span class="svc-tag">9 Nights</span><span class="svc-tag">Goddess</span><span class="svc-tag">Festival</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🌀</span><h3 class="svc-title">Mangal Dosh Puja</h3><p class="svc-te">మంగళ దోష పూజ</p><p class="svc-desc">Special rituals for those with Mangal (Kuja) Dosha in the horoscope — essential before marriage to neutralize its effects.</p><div class="svc-tags"><span class="svc-tag">Dosha</span><span class="svc-tag">Pre-Marriage</span></div></div>
+      <div class="svc-card"><span class="svc-icon">🐄</span><h3 class="svc-title">Go Puja</h3><p class="svc-te">గో పూజ</p><p class="svc-desc">Sacred cow worship — performed for overall family wellbeing, removal of sins and invocation of ancestral blessings.</p><div class="svc-tags"><span class="svc-tag">Auspicious</span><span class="svc-tag">Family</span></div></div>
+      <div class="svc-card"><span class="svc-icon">⚗️</span><h3 class="svc-title">Any Custom Ritual</h3><p class="svc-te">ఏ కర్మ అయినా</p><p class="svc-desc">Don't see the ritual you need? Panditji can perform any Vedic, Smartha or traditional ceremony. Contact us with your requirement.</p><div class="svc-tags"><span class="svc-tag">Any Ritual</span><span class="svc-tag">Contact Us</span></div></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════ BOOKING PAGE ═══════════════ -->
+<div id="page-booking" class="page">
+<section class="sec sec-dark">
+  <div class="booking-wrap">
+    <div class="booking-info">
+      <div class="eyebrow left"><span data-en>Book a Session</span><span data-hi>सत्र बुक करें</span><span data-te>సెషన్ బుక్</span></div>
+      <h2 class="sec-title light"><span data-en>Schedule Your<em>Consultation</em></span><span data-hi>अपनी परामर्श<em>बुक करें</em></span><span data-te>మీ సంప్రదింపు<em>బుక్ చేయండి</em></span></h2>
+      <p class="booking-desc"><span data-en>Every consultation with Panditji is personal, unhurried and deeply considered. Choose your service, pick a time and receive a WhatsApp confirmation with all details.</span><span data-hi>हर परामर्श व्यक्तिगत और विस्तृत होता है।</span><span data-te>ప్రతి సంప్రదింపు వ్యక్తిగతంగా మరియు శ్రద్ధగా నిర్వహించబడుతుంది.</span></p>
+      <ul class="booking-features">
+        <li><span data-en>Online video consultations (Zoom / Google Meet)</span><span data-hi>ऑनलाइन वीडियो परामर्श (Zoom / Google Meet)</span><span data-te>ఆన్‌లైన్ వీడియో సంప్రదింపు</span></li>
+        <li><span data-en>In-person sessions at Kakinada, AP</span><span data-hi>काकीनाडा में व्यक्तिगत मिलन</span><span data-te>కాకినాడలో ముఖాముఖి</span></li>
+        <li><span data-en>Home visit available in Kakinada & nearby districts</span><span data-hi>काकीनाडा और आसपास गृह सेवा उपलब्ध</span><span data-te>కాకినాడ మరియు సమీప జిల్లాలలో గృహ సేవ</span></li>
+        <li><span data-en>WhatsApp confirmation sent within 24 hours</span><span data-hi>24 घंटे में WhatsApp पुष्टि</span><span data-te>24 గంటలలో WhatsApp నిర్ధారణ</span></li>
+        <li><span data-en>Sessions in Telugu, Hindi & English</span><span data-hi>तेलुगु, हिंदी और अंग्रेजी में</span><span data-te>తెలుగు, హిందీ మరియు ఆంగ్లంలో</span></li>
+        <li><span data-en>Emergency death rites available 24/7</span><span data-hi>आपातकालीन अंत्येष्टि 24/7 उपलब्ध</span><span data-te>అత్యవసర అంత్యక్రియలు 24/7 అందుబాటులో</span></li>
+        <li><span data-en>Written summary after consultation</span><span data-hi>परामर्श के बाद लिखित सारांश</span><span data-te>సంప్రదింపు తర్వాత వ్రాతపూర్వక సారాంశం</span></li>
+      </ul>
+      <div class="direct-contact">
+        <div class="direct-title"><span data-en>Connect Directly</span><span data-hi>सीधे संपर्क करें</span><span data-te>నేరుగా సంప్రదించండి</span></div>
+        <a class="direct-link" href="https://wa.me/919949859132" target="_blank"><div class="direct-link-icon">💬</div>WhatsApp: +91 99498 59132</a>
+        <a class="direct-link" href="tel:+919949859132"><div class="direct-link-icon">📞</div>Call: +91 99498 59132</a>
+        <a class="direct-link" href="mailto:dhanvisriram@gmail.com"><div class="direct-link-icon">✉️</div>dhanvisriram@gmail.com</a>
+      </div>
+    </div>
+    <div class="book-form-wrap">
+      <div class="form-head"><span data-en>Request a Session</span><span data-hi>सत्र अनुरोध</span><span data-te>సెషన్ అభ్యర్థన</span></div>
+      <div class="form-subhead"><span data-en>We confirm within 24 hours via WhatsApp</span><span data-hi>24 घंटे में WhatsApp पर पुष्टि</span><span data-te>24 గంటలలో WhatsApp ద్వారా నిర్ధారణ</span></div>
+      <form onsubmit="handleForm(event)">
+        <div class="fg-row">
+          <div class="fg"><label><span data-en>Full Name *</span><span data-hi>पूरा नाम *</span><span data-te>పూర్తి పేరు *</span></label><input type="text" required placeholder="Your name"/></div>
+          <div class="fg"><label><span data-en>Phone / WhatsApp *</span><span data-hi>फ़ोन / WhatsApp *</span><span data-te>ఫోన్ / WhatsApp *</span></label><input type="tel" required placeholder="+91 XXXXX XXXXX"/></div>
+        </div>
+        <div class="fg"><label><span data-en>Email</span><span data-hi>ईमेल</span><span data-te>ఇమెయిల్</span></label><input type="email" placeholder="your@email.com"/></div>
+        <div class="fg">
+          <label><span data-en>Service Required *</span><span data-hi>सेवा *</span><span data-te>సేవ *</span></label>
+          <select required>
+            <option value="">— Select —</option>
+            <optgroup label="Pujas & Homas"><option>Satyanarayan Puja</option><option>Lakshmi Puja</option><option>Ganapati Homam</option><option>Navgraha Shanti</option><option>Griha Pravesh</option><option>Business/Shop Puja</option></optgroup>
+            <optgroup label="Birth Rites"><option>Jatakarma</option><option>Namakarana</option><option>Annaprashana</option><option>Chudakarana</option><option>Upanayanam</option><option>Vidyarambham</option></optgroup>
+            <optgroup label="Marriage"><option>Kundali Milan</option><option>Vivah Muhurtam</option><option>Vivah Ceremony</option><option>Nischitartham (Engagement)</option><option>Seemantham</option></optgroup>
+            <optgroup label="Death & Shraddha"><option>Antyesti (Last Rites)</option><option>Masikam</option><option>Abdikam / Taddinam</option><option>Pitru Tarpan</option><option>Shraddha Ceremony</option><option>Punyahavachanam</option></optgroup>
+            <optgroup label="Astrology & Vaastu"><option>Vedic Astrology Reading</option><option>Kundali / Birth Chart</option><option>Muhurtham Selection</option><option>Vaastu — Home</option><option>Vaastu — Commercial</option></optgroup>
+            <option>Other / Not Listed</option>
+          </select>
+        </div>
+        <div class="fg-row">
+          <div class="fg"><label><span data-en>Preferred Date *</span><span data-hi>पसंदीदा तिथि *</span><span data-te>ఇష్టమైన తేదీ *</span></label><input type="date" required id="datepick"/></div>
+          <div class="fg"><label><span data-en>Preferred Time</span><span data-hi>समय</span><span data-te>సమయం</span></label><select><option>Morning (9–12)</option><option>Afternoon (12–4)</option><option>Evening (4–7)</option><option>Any Time</option></select></div>
+        </div>
+        <div class="fg"><label><span data-en>Mode</span><span data-hi>माध्यम</span><span data-te>మాధ్యమం</span></label><select><option>Online (Video Call)</option><option>In-Person — Kakinada</option><option>Home Visit</option><option>Phone Call</option></select></div>
+        <div class="fg"><label><span data-en>Your Query</span><span data-hi>आपका प्रश्न</span><span data-te>మీ విచారణ</span></label><textarea placeholder="Briefly describe what guidance you seek..."></textarea></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;padding:1.1rem;font-size:.8rem">
+          <span data-en>Request Booking ✦</span><span data-hi>बुकिंग अनुरोध ✦</span><span data-te>బుకింగ్ అభ్యర్థన ✦</span>
+        </button>
+        <p class="form-note"><span data-en>Panditji's team will confirm your slot within 24 hours via WhatsApp or call. For urgent ceremonies (last rites), call directly.</span><span data-hi>पंडितजी की टीम 24 घंटे में WhatsApp से पुष्टि करेगी।</span><span data-te>పండితుల టీమ్ 24 గంటలలో WhatsApp ద్వారా నిర్ధారిస్తుంది.</span></p>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════ CONTACT PAGE ═══════════════ -->
+<div id="page-contact" class="page">
+<div style="padding:5rem 3rem 1rem;max-width:800px;margin:0 auto;text-align:center">
+  <div class="eyebrow" style="justify-content:center"><span data-en>Get in Touch</span><span data-hi>संपर्क करें</span><span data-te>సంప్రదించండి</span></div>
+  <h1 class="sec-title"><span data-en>Reach Out to <em>Panditji</em></span><span data-hi>पंडितजी से <em>संपर्क करें</em></span><span data-te>పండితుడిని <em>సంప్రదించండి</em></span></h1>
+</div>
+<section class="sec" style="padding-top:2rem">
+  <div class="contact-grid">
+    <div>
+      <div class="contact-card">
+        <div class="contact-card-title"><span data-en>Contact Details</span><span data-hi>संपर्क विवरण</span><span data-te>సంప్రదింపు వివరాలు</span></div>
+        <div class="cm"><div class="cm-icon">📞</div><div><div class="cm-lbl">Phone & WhatsApp</div><a class="cm-val" href="tel:+919949859132">+91 99498 59132</a></div></div>
+        <div class="cm"><div class="cm-icon">💬</div><div><div class="cm-lbl">WhatsApp</div><a class="cm-val" href="https://wa.me/919949859132" target="_blank">Message on WhatsApp</a></div></div>
+        <div class="cm"><div class="cm-icon">✉️</div><div><div class="cm-lbl">Email</div><a class="cm-val" href="mailto:dhanvisriram@gmail.com">dhanvisriram@gmail.com</a></div></div>
+        <div class="cm"><div class="cm-icon">📍</div><div><div class="cm-lbl">Address</div><div class="cm-val" style="cursor:default;font-size:.98rem;line-height:1.7">YSR New Colony,<br>Madhavapatnam, Kakinada,<br>Andhra Pradesh — 533005<br><span style="font-size:.75rem;color:var(--muted)">East Godavari District</span></div></div></div>
+        <div class="cm"><div class="cm-icon">🌐</div><div><div class="cm-lbl">Online Sessions</div><div class="cm-val" style="cursor:default">Available Worldwide</div></div></div>
+        <div class="cm" style="border-bottom:none"><div class="cm-icon">⏰</div><div><div class="cm-lbl">Emergency</div><div class="cm-val" style="cursor:default;font-size:.9rem">Death rites available 24/7<br><span style="font-size:.75rem;color:var(--muted)">Call directly for urgent ceremonies</span></div></div></div>
+      </div>
+      <div class="wa-cta">
+        <div class="wa-cta-text"><span data-en>Quickest Response</span><span data-hi>सबसे तेज जवाब</span><span data-te>వేగంగా స్పందన</span></div>
+        <a class="btn btn-gold" style="width:100%;justify-content:center" href="https://wa.me/919949859132?text=Namaste%20Panditji%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank">💬 WhatsApp Panditji Now</a>
+      </div>
+    </div>
+    <div class="cf">
+      <div style="margin-bottom:2rem"><div style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--maroon);margin-bottom:.3rem"><span data-en>Send a Message</span><span data-hi>संदेश भेजें</span><span data-te>సందేశం పంపండి</span></div><p style="color:var(--muted);font-size:.85rem;font-weight:300"><span data-en>We respond within 24 hours</span><span data-hi>24 घंटे में जवाब</span><span data-te>24 గంటలలో స్పందిస్తాం</span></p></div>
+      <form onsubmit="handleForm(event)">
+        <div class="fg-row">
+          <div class="fg"><label>Name *</label><input type="text" required placeholder="Your full name"/></div>
+          <div class="fg"><label>Phone</label><input type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+        </div>
+        <div class="fg"><label>Email *</label><input type="email" required placeholder="your@email.com"/></div>
+        <div class="fg"><label>Subject</label><select><option>General Enquiry</option><option>Consultation Booking</option><option>Ritual / Ceremony</option><option>Online Session</option><option>Vaastu Consultation</option><option>Emergency Rites</option><option>Other</option></select></div>
+        <div class="fg"><label>Message *</label><textarea required placeholder="How can Panditji help you?" style="min-height:120px"></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:1.1rem"><span data-en>Send Message ✦</span><span data-hi>संदेश भेजें ✦</span><span data-te>సందేశం పంపండి ✦</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MAP / ADDRESS SECTION -->
+<div class="map-section">
+  <div class="map-inner">
+    <div class="address-card">
+      <div class="address-title">📍 Find Us</div>
+      <div class="address-line">
+        <span class="address-bold">Pandit Kandala Sri Ram Murthy Sarma</span><br>
+        YSR New Colony<br>
+        Madhavapatnam<br>
+        Kakinada, East Godavari District<br>
+        <span class="address-bold">Andhra Pradesh — 533005</span><br><br>
+        <span class="address-bold">📞</span> +91 99498 59132<br>
+        <span class="address-bold">✉️</span> dhanvisriram@gmail.com<br><br>
+        <span style="font-size:.8rem;color:var(--muted)">4 km from Kakinada Town · Near Kakinada Port Railway Station</span>
+      </div>
+      <div style="margin-top:1.5rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <a class="btn btn-outline" href="https://maps.google.com/?q=Madhavapatnam,Kakinada,AP" target="_blank" style="font-size:.7rem;padding:.7rem 1.2rem">📍 Open in Maps</a>
+        <a class="btn btn-primary" href="https://wa.me/919949859132" target="_blank" style="font-size:.7rem;padding:.7rem 1.2rem">💬 WhatsApp Directions</a>
+      </div>
+    </div>
+    <div class="map-embed">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7662.456!2d82.2475!3d16.9691!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3827c77e8b3c7d%3A0x8c40c8e4c9f2a5b8!2sMadhavapatnam%2C%20Kakinada%2C%20Andhra%20Pradesh%20533005!5e0!3m2!1sen!2sin!4v1678900000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="sec sec-alt">
+  <div class="sec-head reveal">
+    <div class="eyebrow"><span data-en>FAQ</span><span data-hi>सामान्य प्रश्न</span><span data-te>తరచుగా అడిగే ప్రశ్నలు</span></div>
+    <h2 class="sec-title"><span data-en>Common <em>Questions</em></span><span data-hi>सामान्य <em>प्रश्न</em></span><span data-te>సాధారణ <em>ప్రశ్నలు</em></span></h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>How do online consultations work?</span><span data-hi>ऑनलाइन परामर्श कैसे होता है?</span><span data-te>ఆన్‌లైన్ సంప్రదింపులు ఎలా పని చేస్తాయి?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>After booking, you receive a WhatsApp confirmation with a Zoom or Google Meet link. Panditji conducts a full consultation with the same depth as in-person. A written summary is shared afterward. Sessions available in Telugu, Hindi and English.</p></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>Can Panditji perform rituals outside Kakinada?</span><span data-hi>क्या पंडितजी काकीनाडा के बाहर संस्कार कर सकते हैं?</span><span data-te>పండితుడు కాకినాడ వెలుపల కర్మలు నిర్వహించగలరా?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>Yes. Panditji travels for major ceremonies across Andhra Pradesh and Telangana. Many rituals can also be performed online or guided virtually. Contact us to discuss your specific requirement and location.</p></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>Are death rites (Antyesti) available urgently?</span><span data-hi>क्या अंत्येष्टि अत्यावश्यक रूप से उपलब्ध है?</span><span data-te>అంత్యక్రియలు అత్యవసరంగా అందుబాటులో ఉన్నాయా?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>Yes. Emergency death rites are available 24/7. Please call directly on +91 99498 59132 — do not wait for email. Panditji understands the urgency of last rites and responds immediately.</p></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>What information do I need for an astrology reading?</span><span data-hi>ज्योतिष पाठन के लिए क्या जानकारी चाहिए?</span><span data-te>జ్యోతిష పఠనానికి ఏ వివరాలు అవసరం?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>Please have your exact birth date, birth time (as precise as possible) and birth place ready. For Kundali Milan, both persons' details are needed. Panditji can work with approximate times, but accuracy improves results significantly.</p></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>In which languages are sessions conducted?</span><span data-hi>किन भाषाओं में परामर्श होता है?</span><span data-te>ఏ భాషలలో సెషన్లు నిర్వహించబడతాయి?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>Sessions are conducted in Telugu (primary), Hindi and English. Panditji ensures you understand every aspect of the guidance provided, regardless of language preference.</p></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span data-en>How are Shraddha and Masikam performed online?</span><span data-hi>ऑनलाइन श्राद्ध और मासिकम कैसे होता है?</span><span data-te>శ్రాద్ధం మరియు మాసికం ఆన్‌లైన్‌లో ఎలా చేస్తారు?</span><div class="faq-ico">+</div></button><div class="faq-a"><p>For online Shraddha, Masikam and Pitru ceremonies, Panditji guides you through the process via video call. He provides a list of required materials beforehand, recites all mantras from the four Vedas, and you perform the physical offering at your location. The result is equally valid and sacred.</p></div></div>
+  </div>
+</section>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">Pandit Kandala Sri Ram Murthy Sarma</div>
+      <p class="footer-tagline">A living custodian of all four Vedas. Performing all sacred rituals from birth to liberation for over 40 years. Now serving families worldwide from Kakinada, Andhra Pradesh.</p>
+      <div style="font-size:.78rem;color:rgba(255,255,255,.35);font-weight:300;line-height:1.8;margin-bottom:1rem">YSR New Colony, Madhavapatnam<br>Kakinada, AP — 533005</div>
+      <div class="social-row">
+        <a class="social-btn" href="https://wa.me/919949859132" target="_blank">💬</a>
+        <a class="social-btn" href="tel:+919949859132">📞</a>
+        <a class="social-btn" href="mailto:dhanvisriram@gmail.com">✉️</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigation</div>
+      <ul class="footer-links">
+        <li><button onclick="showPage('home')"><span data-en>Home</span><span data-hi>होम</span><span data-te>హోమ్</span></button></li>
+        <li><button onclick="showPage('about')"><span data-en>About Panditji</span><span data-hi>पंडितजी के बारे में</span><span data-te>పండితుడి గురించి</span></button></li>
+        <li><button onclick="showPage('services')"><span data-en>All Services</span><span data-hi>सभी सेवाएँ</span><span data-te>అన్ని సేవలు</span></button></li>
+        <li><button onclick="showPage('booking')"><span data-en>Book a Session</span><span data-hi>सत्र बुक करें</span><span data-te>సెషన్ బుక్</span></button></li>
+        <li><button onclick="showPage('contact')"><span data-en>Contact</span><span data-hi>संपर्क</span><span data-te>సంప్రదించు</span></button></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><button onclick="showPage('services')">Pujas & Homams</button></li>
+        <li><button onclick="showPage('services')">Vedic Astrology</button></li>
+        <li><button onclick="showPage('services')">Vaastu Shastra</button></li>
+        <li><button onclick="showPage('services')">Death & Shraddha</button></li>
+        <li><button onclick="showPage('services')">Birth Rites</button></li>
+        <li><button onclick="showPage('services')">Marriage Rituals</button></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+919949859132">+91 99498 59132</a></li>
+        <li><a href="mailto:dhanvisriram@gmail.com">dhanvisriram@gmail.com</a></li>
+        <li><a href="https://wa.me/919949859132" target="_blank">WhatsApp</a></li>
+      </ul>
+      <div style="margin-top:1.5rem;padding:1rem;background:rgba(200,168,75,.08);border:1px solid rgba(200,168,75,.15);border-radius:2px">
+        <div style="font-size:.63rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem">Emergency</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.55);font-weight:300;line-height:1.7">Death rites available<br><strong style="color:rgba(255,255,255,.8)">24 / 7</strong> — Call directly</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Pandit Kandala Sri Ram Murthy Sarma · All rights reserved</div>
+    <div class="footer-om">ॐ</div>
+    <div class="footer-copy">YSR New Colony · Madhavapatnam · Kakinada · AP 533005</div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="floats">
+  <div class="float-wrap"><span class="float-tip">WhatsApp Panditji</span><a class="float-btn float-wa" href="https://wa.me/919949859132?text=Namaste%20Panditji" target="_blank">💬</a></div>
+  <div class="float-wrap"><span class="float-tip">Call Panditji</span><a class="float-btn float-call" href="tel:+919949859132">📞</a></div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-ov" id="modal">
+  <div class="modal">
+    <button class="modal-close" onclick="document.getElementById('modal').classList.remove('show')">×</button>
+    <div class="modal-icon">🙏</div>
+    <h2 class="modal-title">Namaste!</h2>
+    <p class="modal-body">Your request has been received. Panditji's team will confirm your booking within 24 hours via WhatsApp.<br><br>For urgent ceremonies, please call directly:<br><strong>+91 99498 59132</strong></p>
+    <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="document.getElementById('modal').classList.remove('show')">
+      <span data-en>Wonderful, Thank You ✦</span><span data-hi>बहुत धन्यवाद ✦</span><span data-te>చాలా ధన్యవాదాలు ✦</span>
+    </button>
+  </div>
+</div>
+
+<script>
+// ── PAGE ROUTING ──
+function showPage(p){
+  document.querySelectorAll('.page').forEach(s=>s.classList.remove('active'));
+  document.getElementById('page-'+p).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  document.getElementById('navlinks').classList.remove('open');
+}
+
+// ── LANGUAGE ──
+function setLang(l){
+  document.documentElement.setAttribute('data-lang',l);
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b=>{
+    if(b.textContent.trim()==={en:'EN',hi:'हिं',te:'తె'}[l]) b.classList.add('active');
+  });
+}
+
+// ── TABS ──
+function showTab(id){
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+
+// ── SCROLL ──
+window.addEventListener('scroll',()=>{
+  const nav=document.getElementById('nav');
+  window.scrollY>60?nav.classList.add('scrolled'):nav.classList.remove('scrolled');
+  const pct=(window.scrollY/(document.body.scrollHeight-window.innerHeight))*100;
+  document.getElementById('prog').style.width=Math.min(pct,100)+'%';
+});
+
+// ── REVEAL ON SCROLL ──
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// ── COUNTER ──
+function animCount(el,target,suffix=''){
+  let start=0;const dur=1800;const step=target/(dur/16);
+  const t=setInterval(()=>{
+    start+=step;
+    if(start>=target){el.textContent=target.toLocaleString()+suffix;clearInterval(t);}
+    else el.textContent=Math.floor(start).toLocaleString()+suffix;
+  },16);
+}
+const authObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      document.querySelectorAll('[data-target]').forEach(el=>{
+        animCount(el,parseInt(el.dataset.target),el.dataset.target=='10000'?'+':'');
+      });
+      if(document.getElementById('c1')) animCount(document.getElementById('c1'),10000,'+');
+      authObs.disconnect();
+    }
+  });
+},{threshold:.3});
+const auth=document.querySelector('.authority');
+if(auth) authObs.observe(auth);
+
+// ── FAQ ──
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!open) item.classList.add('open');
+}
+
+// ── FORM ──
+function handleForm(e){
+  e.preventDefault();
+  document.getElementById('modal').classList.add('show');
+}
+
+// ── MIN DATE ──
+window.addEventListener('DOMContentLoaded',()=>{
+  const dp=document.getElementById('datepick');
+  if(dp) dp.min=new Date().toISOString().split('T')[0];
+});
+
+// ── CLOSE MODAL OUTSIDE ──
+document.getElementById('modal').addEventListener('click',function(e){
+  if(e.target===this) this.classList.remove('show');
+});
+</script>
+</body>
+</html>
